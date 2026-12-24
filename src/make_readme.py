@@ -14,7 +14,7 @@ pct = lambda x, d=1: f"{100 * x:.{d}f}%"
 
 The face module of an attendance kiosk: it finds a face, checks that it is live and not a print, mask or screen, and then identifies the person or reports that they are unknown.
 
-![The kiosk pipeline](report/pipeline.png)
+![The kiosk pipeline](docs/architecture.png)
 
 ## Results
 
@@ -65,7 +65,7 @@ Three pretrained models go in `models/`:
 | A6 | `src.speed` |
 | Viva rehearsal | `src.rehearse_viva` |
 | Kiosk rule and privacy checks | `src.test_kiosk` |
-| Figures and this README | `src.figures`, `src.make_readme` |
+| Figures, diagrams (needs draw.io) and this README | `src.figures`, `src.diagrams`, `src.make_readme` |
 
 LFW needs `lfw.tgz`, `pairs.txt` and `lfw_attributes.txt` in `data/lfw/`. CelebA-Spoof needs the authors' two intra-test label files and the archive index in `data/celeba_spoof/`.
 

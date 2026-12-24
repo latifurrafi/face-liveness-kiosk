@@ -10,9 +10,8 @@ models/face_recognition_sface_2021dec.onnx
 results/first_run/*.pt
 results/first_run/*.joblib
 # The course report and slides are handed in separately.
-report/*
-!report/pipeline.png
-src/make_report.py
+report/
+paper/
+src/make_paper.py
 src/make_slides.py
-src/word.py
 src/deck.py
