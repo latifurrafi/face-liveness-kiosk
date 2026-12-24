@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.DS_Store
+# Face images and embeddings are personal data, and the datasets may not be passed on: never publish them.
+data/
+# Pretrained models to download from their authors (ArcFace is for non-commercial research only).
+models/arcface_w600k_r50.onnx
+models/face_recognition_sface_2021dec.onnx
+# Models of the first training attempt.
+results/first_run/*.pt
+results/first_run/*.joblib
+# The course report and slides are handed in separately.
+report/*
+!report/pipeline.png
+src/make_report.py
+src/make_slides.py
+src/word.py
+src/deck.py

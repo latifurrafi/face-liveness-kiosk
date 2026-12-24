@@ -1,0 +1,13 @@
+torch==2.16.0
+torchvision==0.29.2
+opencv-contrib-python==5.1.0.95
+scikit-learn==1.10.0
+matplotlib==3.11.2
+streamlit==1.69.0
+python-docx==1.2.0
+python-pptx==1.0.2
+cryptography==51.0.1
+joblib==1.6.0
+numpy==2.5.5
+onnxruntime==1.32.0
+requests==2.34.2

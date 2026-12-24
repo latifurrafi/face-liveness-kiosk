@@ -1,0 +1,26 @@
+{
+ "rounds": 20,
+ "events": {
+  "enrolled people, other photos": {
+   "accepted": 106,
+   "unknown": 1
+  },
+  "people who are not enrolled": {
+   "unknown": 98,
+   "spoof": 2
+  },
+  "LCC-FASD spoofs": {
+   "unknown": 36,
+   "spoof": 163,
+   "no face": 1
+  },
+  "CelebA-Spoof test spoofs": {
+   "spoof": 174,
+   "unknown": 24,
+   "no face": 2
+  }
+ },
+ "right_person_found": 106,
+ "right_person_missed": 1,
+ "strangers_matched": 0
+}

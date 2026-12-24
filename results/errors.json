@@ -1,0 +1,165 @@
+{
+ "lfw": [
+  {
+   "pair": [
+    "Janica_Kostelic_0001",
+    "Janica_Kostelic_0002"
+   ],
+   "same": true,
+   "score": 0.1966140866279602,
+   "fold": 0
+  },
+  {
+   "pair": [
+    "Martha_Bowen_0001",
+    "Martha_Bowen_0002"
+   ],
+   "same": true,
+   "score": 0.1609593778848648,
+   "fold": 0
+  },
+  {
+   "pair": [
+    "Cristina_Fernandez_0001",
+    "Cristina_Fernandez_0002"
+   ],
+   "same": true,
+   "score": 0.002021901309490204,
+   "fold": 3
+  },
+  {
+   "pair": [
+    "Elisabeth_Schumacher_0001",
+    "Elisabeth_Schumacher_0002"
+   ],
+   "same": true,
+   "score": 0.001740969717502594,
+   "fold": 4
+  },
+  {
+   "pair": [
+    "Jim_OBrien_0001",
+    "Jim_OBrien_0002"
+   ],
+   "same": true,
+   "score": 0.020771026611328125,
+   "fold": 4
+  },
+  {
+   "pair": [
+    "Jim_OBrien_0001",
+    "Jim_OBrien_0003"
+   ],
+   "same": true,
+   "score": -0.015470355749130249,
+   "fold": 4
+  },
+  {
+   "pair": [
+    "Janela_Jara_0001",
+    "Pa_Kou_Hang_0001"
+   ],
+   "same": false,
+   "score": 0.24511905014514923,
+   "fold": 5
+  },
+  {
+   "pair": [
+    "Debra_Messing_0001",
+    "Debra_Messing_0002"
+   ],
+   "same": true,
+   "score": 0.15977486968040466,
+   "fold": 6
+  },
+  {
+   "pair": [
+    "Surakait_Sathirathai_0001",
+    "Surakait_Sathirathai_0002"
+   ],
+   "same": true,
+   "score": 0.09170790016651154,
+   "fold": 6
+  }
+ ],
+ "celeba": {
+  "accepted": 949,
+  "accepted_rare": 923,
+  "apcer_rare": 0.22139601822979132,
+  "apcer_other": 0.008207070707070708,
+  "per_type": {
+   "Photo": {
+    "n_rare": 178,
+    "accepted_rare": 1,
+    "n_other": 374,
+    "accepted_other": 0
+   },
+   "Poster": {
+    "n_rare": 758,
+    "accepted_rare": 45,
+    "n_other": 83,
+    "accepted_other": 1
+   },
+   "A4": {
+    "n_rare": 849,
+    "accepted_rare": 138,
+    "n_other": 107,
+    "accepted_other": 1
+   },
+   "Face mask": {
+    "n_rare": 107,
+    "accepted_rare": 0,
+    "n_other": 605,
+    "accepted_other": 5
+   },
+   "Upper body mask": {
+    "n_rare": 798,
+    "accepted_rare": 112,
+    "n_other": 5,
+    "accepted_other": 1
+   },
+   "Region mask": {
+    "n_rare": 53,
+    "accepted_rare": 0,
+    "n_other": 457,
+    "accepted_other": 0
+   },
+   "PC": {
+    "n_rare": 998,
+    "accepted_rare": 627,
+    "n_other": 0,
+    "accepted_other": 0
+   },
+   "Pad": {
+    "n_rare": 186,
+    "accepted_rare": 0,
+    "n_other": 345,
+    "accepted_other": 10
+   },
+   "Phone": {
+    "n_rare": 242,
+    "accepted_rare": 0,
+    "n_other": 674,
+    "accepted_other": 8
+   },
+   "3D mask": {
+    "n_rare": 0,
+    "accepted_rare": 0,
+    "n_other": 518,
+    "accepted_other": 0
+   }
+  },
+  "people_with_spoofs": 328,
+  "people_with_an_accepted_spoof": 128,
+  "people_for_half": 21,
+  "only_wide_rejects": 11,
+  "only_face_rejects": 1,
+  "both_networks_say_live": 937,
+  "live_rejected": 37
+ },
+ "lcc": {
+  "spoofs_accepted": 1155,
+  "live_rejected": 57,
+  "no_face_found": 56
+ }
+}

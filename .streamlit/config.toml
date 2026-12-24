@@ -1,0 +1,7 @@
+[server]
+address = "localhost"   # only this computer can open the app
+headless = true
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,9 @@
+{
+ "test_rare_share": 0.568215892053973,
+ "first_train_rare_share": 0.04569730181581758,
+ "final_train_rare_share": 0.16154276131917272,
+ "rare_people": 114,
+ "train_images": 74241,
+ "train_people": 1708,
+ "first_missed_rare": 0.933
+}
