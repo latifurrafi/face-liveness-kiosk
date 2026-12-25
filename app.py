@@ -7,6 +7,7 @@ from datetime import date
 
 import cv2
 import numpy as np
+import pandas  # noqa: F401  Load it fully first: the attendance table and the liveness check may otherwise meet it half loaded.
 import streamlit as st
 
 from src.common import ROOT
